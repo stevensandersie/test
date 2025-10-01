@@ -106,7 +106,6 @@ public class Apotik {
 		for (int i = 0; i < numberlist.size(); i++) {
 			for (int j = 0; j < numberlist.size() - i - 1; j++) {
 				if (numberlist.get(j).compareTo(numberlist.get(j+1)) > 0) {
-					int
 					
 				}
 			}
